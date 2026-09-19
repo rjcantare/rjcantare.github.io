@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Lead-Qualification Chatbot for Messenger — Rain Cantare</title>
+<meta name="description" content="Case study: an n8n workflow that runs a Google Gemini AI agent behind a Facebook Messenger webhook to answer prospect questions and route qualified leads.">
+
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="alternate icon" href="../assets/images/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f8fa">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1013">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Lead-Qualification Chatbot for Messenger — Rain Cantare">
+<meta property="og:description" content="An n8n workflow that runs a Google Gemini AI agent behind a Facebook Messenger webhook to answer prospect questions and route qualified leads.">
+<meta property="og:image" content="../assets/images/n8n-workflow.png">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a href="../index.html" class="nav-brand"><span class="dot">RC</span><span class="full">&nbsp;— Rain Cantare</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#skills">Skills</a></li>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">◑</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="container case-hero reveal">
+    <a class="back-link" href="../index.html#projects">← Back to projects</a>
+    <span class="section-label" style="margin-top:22px;">Case Study</span>
+    <h1>AI Lead-Qualification Chatbot for Facebook Messenger</h1>
+    <p style="color:var(--text-muted); max-width:640px;">An n8n workflow that puts a conversational AI agent behind a Facebook Page's Messenger inbox — built to handle real inbound leads without requiring round-the-clock availability.</p>
+    <div class="case-meta">
+      <span class="tag">n8n</span>
+      <span class="tag">Google Gemini</span>
+      <span class="tag">Webhooks</span>
+      <span class="tag">Conversational AI Agent</span>
+      <span class="tag">Memory / Context</span>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <div class="case-section reveal">
+      <h2>Problem</h2>
+      <p>Alongside his engineering work, Rain runs a Facebook Page for his part-time role as a Sun Life Financial Advisor. Prospects message the Page at all hours with scheduling requests and product questions, but Rain can't staff it around the clock himself — and a slow or missed reply can mean a lost lead. The goal was to let the Page respond immediately and usefully, while still making sure any qualified prospect gets routed to Rain personally rather than stuck talking to a bot indefinitely.</p>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>Workflow</h2>
+      <p>The automation is built entirely in n8n. A single <strong>Webhook</strong> node handles both sides of the Messenger integration: a <code>GET</code> request for Facebook's initial verification handshake, and a <code>POST</code> request for every incoming message. An <strong>If</strong> node splits those two cases — verification requests are answered immediately by a <strong>Respond to Webhook</strong> node, while real messages continue into the AI path.</p>
+      <p>On the message path, a <strong>"Get a document"</strong> step retrieves reference context before the message reaches an <strong>AI Agent</strong> node. That agent is built on a <strong>Google Gemini</strong> chat model with a <strong>Simple Memory</strong> component attached, so it can hold conversational context across multiple messages rather than treating each reply in isolation. The agent's response is then sent back to the prospect through an <strong>HTTP Request</strong> node calling the Messenger API.</p>
+      <ul>
+        <li>Webhook (GET verification / POST messages) → If (branch)</li>
+        <li>Verification branch → Respond to Webhook</li>
+        <li>Message branch → Get a document (context) → AI Agent (Gemini + Simple Memory) → HTTP Request (reply via Messenger API)</li>
+      </ul>
+      <figure class="case-figure">
+        <img src="../assets/images/n8n-workflow.png" alt="n8n canvas: a Webhook node branches through an If node; the verification path goes to Respond to Webhook, and the message path flows through Get a document into an AI Agent node wired to a Google Gemini chat model and Simple Memory, ending in an HTTP Request node." loading="lazy" data-zoomable>
+        <figcaption>The full n8n canvas. Click to zoom in and read individual node labels.</figcaption>
+      </figure>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>It in action</h2>
+      <p>A real exchange handled by the agent: it answers a scheduling question, confirms the best way to reach the prospect, and flags the conversation as a follow-up request for Rain — all without a human in the loop for the initial reply. The prospect's name and contact number are redacted below for their privacy.</p>
+      <figure class="case-figure">
+        <img src="../assets/images/n8n-fbchat-demo.png" alt="Facebook Messenger conversation on the Rain Cantare - Sun Life Financial Advisor page: the AI agent asks for a preferred day, time, and contact method, confirms it will flag the conversation as an immediate follow-up request for Rain, and answers a general question about getting started with insurance." loading="lazy" data-zoomable>
+        <figcaption>Redacted for the prospect's privacy — name and phone number blocked out.</figcaption>
+      </figure>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>Outcome</h2>
+      <p>The agent is designed to answer common Messenger questions in natural language around the clock and to hand off qualified conversations to Rain personally for the actual follow-up call — demonstrated in the exchange above. This project is also what pulled Rain from experimenting with AI APIs into treating automation as a real engineering discipline: webhook contracts, conversational memory, and structured handoffs, not just a prompt in a playground.</p>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>Stack</h2>
+      <div class="project-tags">
+        <span class="tag">n8n</span>
+        <span class="tag">Google Gemini</span>
+        <span class="tag">Webhooks</span>
+        <span class="tag">Conversational AI Agents</span>
+        <span class="tag">Memory / Context Management</span>
+        <span class="tag">Facebook Messenger API</span>
+      </div>
+    </div>
+
+    <p style="margin: 40px 0 80px;"><a href="../index.html#projects">← Back to all projects</a></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  © <span data-year>2026</span> Rainiel Jhon Cantare. Built with plain HTML, CSS &amp; JS.
+</footer>
+
+<div class="lightbox" data-lightbox>
+  <img src="" alt="">
+</div>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
