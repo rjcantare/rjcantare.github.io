@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lead Routing & Prioritization — Rain Cantare</title>
+<meta name="description" content="Case study: a Zapier automation that scores incoming leads and fast-tracks high-priority ones with an AI-drafted outreach email and instant team alerts.">
+
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="alternate icon" href="../assets/images/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f8fa">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1013">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lead Routing & Prioritization — Rain Cantare">
+<meta property="og:description" content="A Zapier automation that scores incoming leads and fast-tracks high-priority ones with an AI-drafted outreach email and instant team alerts.">
+<meta property="og:image" content="../assets/images/diagram-lead-routing.svg">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a href="../index.html" class="nav-brand"><span class="dot">RC</span><span class="full">&nbsp;— Rain Cantare</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#skills">Skills</a></li>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">◑</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="container case-hero reveal">
+    <a class="back-link" href="../index.html#projects">← Back to projects</a>
+    <span class="section-label" style="margin-top:22px;">Case Study</span>
+    <h1>Lead Routing &amp; Prioritization</h1>
+    <p style="color:var(--text-muted); max-width:640px;">A Zapier automation that scores incoming leads and branches them by priority, so the leads most likely to close get an immediate, personalized response instead of waiting in a generic queue.</p>
+    <div class="case-meta">
+      <span class="tag">Zapier</span>
+      <span class="tag">Paths / Branching</span>
+      <span class="tag">AI-Drafted Outreach</span>
+      <span class="tag">Slack + Sheets</span>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <div class="case-section reveal">
+      <h2>Problem</h2>
+      <p>Not every inbound lead deserves the same response speed. Treating a ready-to-buy lead the same as a cold, exploratory inquiry either wastes a sales team's attention or, worse, lets a high-value lead go cold while it sits in a generic queue. This automation was built to automatically tell the two apart the moment a lead comes in, rather than relying on someone to triage it by hand.</p>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>Workflow</h2>
+      <p>When a new lead comes in, a <strong>Paths by Zapier</strong> step evaluates it against a set of path conditions and classifies it as High Priority or Low Priority.</p>
+      <p>On the <strong>High Priority</strong> path, the lead is immediately logged as a new row in <strong>Google Sheets</strong> and posted to a <strong>Slack</strong> channel so the team has instant visibility, while in parallel an <strong>AI by Zapier</strong> step drafts a personalized outreach email for that specific lead, which is sent right away through <strong>Gmail</strong>.</p>
+      <p>On the <strong>Low Priority</strong> path, the automation simply sends a notification email to the sales team so the lead still gets picked up, just through normal manual follow-up rather than an instant automated response.</p>
+      <ul>
+        <li>New Lead (trigger) → Paths: classify High / Low priority</li>
+        <li>High priority → Google Sheets (log) + Slack (alert) + AI-drafted email → Gmail (send to lead)</li>
+        <li>Low priority → Gmail (notify sales team for manual follow-up)</li>
+      </ul>
+      <figure class="case-figure">
+        <img src="../assets/images/diagram-lead-routing.svg" alt="Diagram of the Zapier workflow: a new lead is scored by a Paths step and branches into a high-priority path (Google Sheets log, Slack alert, AI-drafted email sent via Gmail) or a low-priority path (notification email to the sales team)" loading="lazy" data-zoomable>
+        <figcaption>The branching logic as built in Zapier — click to zoom.</figcaption>
+      </figure>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>Outcome</h2>
+      <p>High-priority leads get a personalized first response and full team visibility within moments of coming in, with no one having to read through every incoming lead first to decide what matters. Lower-priority leads aren't dropped either — they route straight to the sales team's normal follow-up process — so the automation adds speed for the leads that need it without adding noise for the ones that don't.</p>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>Stack</h2>
+      <div class="project-tags">
+        <span class="tag">Zapier</span>
+        <span class="tag">Paths / Branching</span>
+        <span class="tag">Google Sheets</span>
+        <span class="tag">Slack</span>
+        <span class="tag">AI by Zapier</span>
+        <span class="tag">Gmail</span>
+      </div>
+    </div>
+
+    <p style="margin: 40px 0 80px;"><a href="../index.html#projects">← Back to all projects</a></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  © <span data-year>2026</span> Rainiel Jhon Cantare. Built with plain HTML, CSS &amp; JS.
+</footer>
+
+<div class="lightbox" data-lightbox>
+  <img src="" alt="">
+</div>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

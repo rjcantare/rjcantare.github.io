@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Content Repurposing Automation — Rain Cantare</title>
+<meta name="description" content="Case study: a Zapier automation that turns one uploaded recording into two AI-written blog articles and two auto-published social posts.">
+
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="alternate icon" href="../assets/images/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f8fa">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1013">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Content Repurposing Automation — Rain Cantare">
+<meta property="og:description" content="A Zapier automation that turns one uploaded recording into two AI-written blog articles and two auto-published social posts.">
+<meta property="og:image" content="../assets/images/diagram-content-repurposing.svg">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a href="../index.html" class="nav-brand"><span class="dot">RC</span><span class="full">&nbsp;— Rain Cantare</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#skills">Skills</a></li>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">◑</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="container case-hero reveal">
+    <a class="back-link" href="../index.html#projects">← Back to projects</a>
+    <span class="section-label" style="margin-top:22px;">Case Study</span>
+    <h1>Content Repurposing Automation</h1>
+    <p style="color:var(--text-muted); max-width:640px;">A Zapier automation that takes a single uploaded recording all the way to two AI-written blog articles and two auto-published social posts, with no manual writing or publishing in between.</p>
+    <div class="case-meta">
+      <span class="tag">Zapier</span>
+      <span class="tag">AI by Zapier</span>
+      <span class="tag">Content Generation</span>
+      <span class="tag">Multi-Platform Publishing</span>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <div class="case-section reveal">
+      <h2>Problem</h2>
+      <p>Turning one recorded video or audio session into ready-to-publish content for multiple platforms is repetitive, time-consuming work: transcribing it, writing a blog post suited to the audience, adapting that into shorter social copy, and manually posting to each platform. Built as a hands-on project for a Zapier no-code automation certification (Tara AI Community+) against a structured brief — using a fictional company and sample content throughout — the goal was to automate that entire repurposing pipeline end to end in Zapier.</p>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>Workflow</h2>
+      <p>A <strong>Google Drive</strong> trigger watches a designated folder for new files. A <strong>Filter by Zapier</strong> step immediately stops anything that isn't an <code>.mp4</code> or <code>.mp3</code>, so the pipeline only runs on actual recordings.</p>
+      <p>The file then goes through three <strong>AI by Zapier</strong> steps in sequence: first, <strong>Extract Content</strong> transcribes the full spoken audio; second, the transcript is turned into two distinct blog drafts — an 800–1,200 word educational how-to guide for small-business owners, and a 1,000–1,500 word thought-leadership piece for founders and professionals; third, those two articles are condensed into one Facebook post and one LinkedIn post, returned as structured data (a content field and a platform field) in plain text.</p>
+      <p><strong>Looping by Zapier</strong> then processes the two generated posts one at a time, and a <strong>Paths</strong> step routes each by its platform field: the Facebook branch publishes directly to the connected Page, and the LinkedIn branch creates a public Share Update.</p>
+      <ul>
+        <li>Google Drive (new file) → Filter (.mp4 / .mp3 only)</li>
+        <li>AI: Extract Content (transcript) → AI: draft 2 blog articles → AI: draft 1 Facebook + 1 LinkedIn post</li>
+        <li>Loop over the 2 posts → Path split → Facebook Page publish / LinkedIn Share Update</li>
+      </ul>
+      <figure class="case-figure">
+        <img src="../assets/images/diagram-content-repurposing.svg" alt="Diagram of the Zapier workflow: Google Drive trigger, filter for mp4/mp3, three chained AI by Zapier steps producing a transcript, two blog drafts, and two social posts, then a loop and a path split publishing to Facebook and LinkedIn" loading="lazy" data-zoomable>
+        <figcaption>The automation as built in Zapier — click to zoom.</figcaption>
+      </figure>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>Outcome</h2>
+      <p>The finished Zap was demonstrated end to end with a successful test run: a single recording dropped into Google Drive comes out the other side as a published Facebook post and a published LinkedIn update, each written for its audience, with the transcription-to-blog-to-social pipeline handled entirely by chained AI steps. The project's deliverable was a full walkthrough recording of the live run, from upload to both posts going live.</p>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>Stack</h2>
+      <div class="project-tags">
+        <span class="tag">Zapier</span>
+        <span class="tag">AI by Zapier</span>
+        <span class="tag">Google Drive</span>
+        <span class="tag">Looping by Zapier</span>
+        <span class="tag">Paths / Branching</span>
+        <span class="tag">Facebook Pages API</span>
+        <span class="tag">LinkedIn API</span>
+      </div>
+    </div>
+
+    <p style="margin: 40px 0 80px;"><a href="../index.html#projects">← Back to all projects</a></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  © <span data-year>2026</span> Rainiel Jhon Cantare. Built with plain HTML, CSS &amp; JS.
+</footer>
+
+<div class="lightbox" data-lightbox>
+  <img src="" alt="">
+</div>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>

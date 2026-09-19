@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <defs>
+    <marker id="arrow1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2dd4bf"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="675" fill="#0e1013"/>
+
+  <!-- row 1 -->
+  <g>
+    <rect x="40" y="90" width="190" height="86" rx="10" fill="#151820" stroke="#262b36"/>
+    <text x="135" y="122" fill="#9aa4b2" font-size="13" text-anchor="middle">TRIGGER</text>
+    <text x="135" y="146" fill="#e6e8eb" font-size="16" text-anchor="middle">Google Drive</text>
+    <text x="135" y="165" fill="#9aa4b2" font-size="12" text-anchor="middle">new file uploaded</text>
+  </g>
+
+  <line x1="230" y1="133" x2="278" y2="133" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrow1)"/>
+
+  <g>
+    <rect x="280" y="90" width="190" height="86" rx="10" fill="#151820" stroke="#262b36"/>
+    <text x="375" y="122" fill="#9aa4b2" font-size="13" text-anchor="middle">FILTER</text>
+    <text x="375" y="146" fill="#e6e8eb" font-size="16" text-anchor="middle">Filter by Zapier</text>
+    <text x="375" y="165" fill="#9aa4b2" font-size="12" text-anchor="middle">only .mp4 / .mp3</text>
+  </g>
+
+  <line x1="470" y1="133" x2="518" y2="133" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrow1)"/>
+
+  <g>
+    <rect x="520" y="90" width="220" height="86" rx="10" fill="#0f2d29" stroke="#2dd4bf"/>
+    <text x="630" y="122" fill="#5eead4" font-size="13" text-anchor="middle">AI BY ZAPIER</text>
+    <text x="630" y="146" fill="#e6e8eb" font-size="16" text-anchor="middle">Extract Content</text>
+    <text x="630" y="165" fill="#9aa4b2" font-size="12" text-anchor="middle">transcribe audio/video</text>
+  </g>
+
+  <line x1="740" y1="133" x2="788" y2="133" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrow1)"/>
+
+  <g>
+    <rect x="790" y="90" width="230" height="86" rx="10" fill="#0f2d29" stroke="#2dd4bf"/>
+    <text x="905" y="115" fill="#5eead4" font-size="13" text-anchor="middle">AI BY ZAPIER</text>
+    <text x="905" y="138" fill="#e6e8eb" font-size="15" text-anchor="middle">Generate 2 blog drafts</text>
+    <text x="905" y="157" fill="#9aa4b2" font-size="11.5" text-anchor="middle">how-to guide + thought-leadership</text>
+  </g>
+
+  <!-- connector down to row 2 -->
+  <path d="M905,176 L905,230 L905,260" stroke="#2dd4bf" stroke-width="2" fill="none" marker-end="url(#arrow1)"/>
+
+  <!-- row 2 -->
+  <g>
+    <rect x="790" y="262" width="230" height="86" rx="10" fill="#0f2d29" stroke="#2dd4bf"/>
+    <text x="905" y="288" fill="#5eead4" font-size="13" text-anchor="middle">AI BY ZAPIER</text>
+    <text x="905" y="311" fill="#e6e8eb" font-size="15" text-anchor="middle">Draft FB + LinkedIn posts</text>
+    <text x="905" y="330" fill="#9aa4b2" font-size="11.5" text-anchor="middle">returns PostingContent / PostingFor</text>
+  </g>
+
+  <line x1="790" y1="305" x2="530" y2="305" stroke="#2dd4bf" stroke-width="2" marker-end="url(#arrow1)"/>
+
+  <g>
+    <rect x="300" y="262" width="230" height="86" rx="10" fill="#151820" stroke="#262b36"/>
+    <text x="415" y="294" fill="#9aa4b2" font-size="13" text-anchor="middle">LOOP</text>
+    <text x="415" y="318" fill="#e6e8eb" font-size="16" text-anchor="middle">Looping by Zapier</text>
+    <text x="415" y="337" fill="#9aa4b2" font-size="12" text-anchor="middle">2 items, one per platform</text>
+  </g>
+
+  <path d="M300,305 L230,305" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+  <path d="M230,305 L230,420" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+  <path d="M230,305 L230,540" stroke="#2dd4bf" stroke-width="2" fill="none"/>
+  <path d="M230,420 L278,420" stroke="#2dd4bf" stroke-width="2" fill="none" marker-end="url(#arrow1)"/>
+  <path d="M230,540 L278,540" stroke="#2dd4bf" stroke-width="2" fill="none" marker-end="url(#arrow1)"/>
+
+  <g>
+    <rect x="280" y="378" width="230" height="86" rx="10" fill="#151820" stroke="#3b5bdb"/>
+    <text x="395" y="404" fill="#8ab4f8" font-size="13" text-anchor="middle">PATH: FACEBOOK</text>
+    <text x="395" y="428" fill="#e6e8eb" font-size="15" text-anchor="middle">Publish to Page</text>
+    <text x="395" y="447" fill="#9aa4b2" font-size="11.5" text-anchor="middle">PostFor = "Facebook"</text>
+  </g>
+
+  <g>
+    <rect x="280" y="498" width="230" height="86" rx="10" fill="#151820" stroke="#3b5bdb"/>
+    <text x="395" y="524" fill="#8ab4f8" font-size="13" text-anchor="middle">PATH: LINKEDIN</text>
+    <text x="395" y="548" fill="#e6e8eb" font-size="15" text-anchor="middle">Create Share Update</text>
+    <text x="395" y="567" fill="#9aa4b2" font-size="11.5" text-anchor="middle">PostFor = "LinkedIn"</text>
+  </g>
+
+  <text x="600" y="630" fill="#5b6472" font-size="13" text-anchor="middle">Drive upload → transcript → two AI-written articles → two AI-written social posts → auto-published</text>
+</svg>

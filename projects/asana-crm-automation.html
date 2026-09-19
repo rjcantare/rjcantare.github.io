@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asana CRM Pipeline Automation — Rain Cantare</title>
+<meta name="description" content="Case study: a Zapier automation that auto-creates a job folder and a content-capture reminder whenever a lead's Asana task reaches Ready to Start.">
+
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="alternate icon" href="../assets/images/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f7f8fa">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1013">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Asana CRM Pipeline Automation — Rain Cantare">
+<meta property="og:description" content="A Zapier automation that auto-creates a job folder and a content-capture reminder whenever a lead's Asana task reaches Ready to Start.">
+<meta property="og:image" content="../assets/images/diagram-asana-crm.svg">
+
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Primary">
+    <a href="../index.html" class="nav-brand"><span class="dot">RC</span><span class="full">&nbsp;— Rain Cantare</span></a>
+    <ul class="nav-links">
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#skills">Skills</a></li>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#experience">Experience</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme">◑</button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="container case-hero reveal">
+    <a class="back-link" href="../index.html#projects">← Back to projects</a>
+    <span class="section-label" style="margin-top:22px;">Case Study</span>
+    <h1>Asana CRM Pipeline Automation</h1>
+    <p style="color:var(--text-muted); max-width:640px;">A Zapier automation that fires the moment a lead is ready to move into execution — setting up the job's file storage and reminding the team to capture marketing content, automatically.</p>
+    <div class="case-meta">
+      <span class="tag">Zapier</span>
+      <span class="tag">Asana</span>
+      <span class="tag">Google Drive</span>
+      <span class="tag">Ops Automation</span>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <div class="case-section reveal">
+      <h2>Problem</h2>
+      <p>Built around a fictional service business running its sales pipeline in Asana (leads tagged by service type, moving through columns like New Leads → Ready to Start → Completed), this automation targets a common ops gap: every job that's ready to start needs the same setup work — a project folder, a reminder to document the job for marketing — but leaving that to a person to remember by hand means it gets skipped under pressure, inconsistently done, or just forgotten.</p>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>Workflow</h2>
+      <p>The trigger is a stage change: a lead's <strong>Asana</strong> task moving into the <strong>"Ready to Start"</strong> column. When that happens, Zapier automatically creates a <strong>Google Drive</strong> folder named from the task's own data — lead name, service type, and date — so every job gets consistent, predictable file storage with zero manual naming.</p>
+      <p>In the same run, Zapier adds a <strong>subtask</strong> to that Asana task titled "Social Media Content," with instructions inserted directly from the task's fields telling the crew lead what to capture and where to upload it — turning a step that's easy to forget into something that shows up automatically on the job's own checklist.</p>
+      <ul>
+        <li>Asana: task moves to "Ready to Start" (trigger)</li>
+        <li>Zapier → create Google Drive folder ({{lead_name}} — {{service_type}} ({{date}}))</li>
+        <li>Zapier → add "Social Media Content" subtask with upload instructions</li>
+      </ul>
+      <figure class="case-figure">
+        <img src="../assets/images/diagram-asana-crm.svg" alt="Diagram: an Asana task moving to the Ready to Start column triggers a Zapier automation that creates a named Google Drive folder and adds a Social Media Content subtask with upload instructions" loading="lazy" data-zoomable>
+        <figcaption>The automation as built in Zapier — click to zoom.</figcaption>
+      </figure>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>Outcome</h2>
+      <p>Every lead that reaches "Ready to Start" gets its job folder and its content-capture reminder set up automatically and consistently — no dependence on someone remembering to do it manually, and no inconsistent folder naming between jobs. It's a small automation, but it closes a real gap between a CRM pipeline stage and the operational and marketing follow-through that stage is supposed to trigger.</p>
+    </div>
+
+    <div class="case-section reveal">
+      <h2>Stack</h2>
+      <div class="project-tags">
+        <span class="tag">Zapier</span>
+        <span class="tag">Asana</span>
+        <span class="tag">Google Drive</span>
+        <span class="tag">Ops Automation</span>
+      </div>
+    </div>
+
+    <p style="margin: 40px 0 80px;"><a href="../index.html#projects">← Back to all projects</a></p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  © <span data-year>2026</span> Rainiel Jhon Cantare. Built with plain HTML, CSS &amp; JS.
+</footer>
+
+<div class="lightbox" data-lightbox>
+  <img src="" alt="">
+</div>
+
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
